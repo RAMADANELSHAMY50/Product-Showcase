@@ -1,0 +1,1816 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar"><head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>تيك زون | TECHZONE - معرض أرقى الأجهزة الذكية واللابتوبات</title>
+    <!-- Google Fonts: Cairo & IBM Plex Sans Arabic + Material Symbols -->
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin href="https://fonts.gstatic.com" rel="preconnect" />
+    <link rel="stylesheet" href="./style.css">
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&amp;family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&amp;display=swap"
+      rel="stylesheet" />
+    <script
+      src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              offwhite: "#F8F7F3",
+              navy: "#142B4A",
+              navydark: "#0B1A2F",
+              orange: "#F28C28",
+              orangehover: "#d97818",
+              surfacecard: "#FFFFFF",
+              muted: "#5B6472",
+              border: "#E5E3DD"
+            }
+          },
+          fontFamily: {
+            cairo: ['Cairo', 'sans-serif'],
+            plex: ['IBM Plex Sans Arabic', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+    <style>
+    body {
+      font-family: 'Cairo', 'IBM Plex Sans Arabic', sans-serif;
+      background-color: #F8F7F3;
+      color: #142B4A;
+      overflow-x: hidden;
+    }
+    .modal-backdrop-blur {
+      backdrop-filter: blur(8px);
+    }
+  </style>
+  </head>
+  <body
+    class="bg-[#F8F7F3] text-brand-navy antialiased selection:bg-brand-orange selection:text-white">
+    <!-- ================= SECTION 1: NAVBAR ================= -->
+    <header
+      class="fixed top-0 inset-x-0 z-50 bg-[#142B4A]/95 backdrop-blur-md border-b border-[#142B4A]/20 transition-all duration-300">
+      <div
+        class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 h-20 flex items-center justify-between gap-4">
+        <!-- Brand Logo -->
+        <a class="flex items-center gap-3 shrink-0 group" href="#">
+          <div
+            class="w-10 h-10 rounded-xl bg-brand-orange flex items-center justify-center text-white shadow-lg shadow-brand-orange/30 group-hover:scale-105 transition-transform">
+            <span class="material-symbols-outlined text-[24px]">devices</span>
+          </div>
+          <div class="flex flex-col">
+            <span
+              class="text-2xl font-black tracking-wider text-white">TECHZONE</span>
+            <span
+              class="text-[10px] text-gray-300 tracking-widest font-semibold uppercase -mt-1">كتالوج
+              الأجهزة الذكية</span>
+          </div>
+        </a>
+        <!-- Desktop Navigation Menu Links -->
+        <nav
+          class="hidden lg:flex items-center gap-7 text-[15px] font-bold text-gray-200">
+          <a class="text-brand-orange hover:text-brand-orange transition-colors"
+            href="#hero">الرئيسية</a>
+          <a class="hover:text-brand-orange transition-colors"
+            href="#smartphones">الهواتف الذكية</a>
+          <a class="hover:text-brand-orange transition-colors"
+            href="#laptops">اللابتوبات</a>
+          <a class="hover:text-brand-orange transition-colors"
+            href="#categories">لابتوبات الألعاب</a>
+          <a class="hover:text-brand-orange transition-colors"
+            href="#categories">الإكسسوارات</a>
+          <a class="hover:text-brand-orange transition-colors"
+            href="#contact">تواصل معنا</a>
+        </nav>
+        <!-- Search Bar (Showcase query) -->
+        <div class="hidden md:flex items-center flex-1 max-w-xs mx-4">
+          <div class="relative w-full">
+            <span
+              class="material-symbols-outlined absolute right-3.5 top-1/2 -translate-y-1/2 text-gray-400 text-[20px]">search</span>
+            <input
+              class="w-full pr-11 pl-4 py-2 text-sm bg-white/10 text-white placeholder-gray-300 rounded-full border border-white/10 focus:outline-none focus:border-brand-orange focus:bg-white/20 transition-all"
+              placeholder="ابحث عن هاتف، لابتوب، أو مواصفات..." type="text" />
+          </div>
+        </div>
+        <!-- Action: Direct WhatsApp CTA & Mobile Toggle -->
+        <div class="flex items-center gap-3 shrink-0">
+          <a
+            class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-brand-orange hover:bg-brand-orangehover text-white text-sm font-bold shadow-md shadow-brand-orange/30 transition-all transform hover:-translate-y-0.5 active:scale-95"
+            href="https://wa.me/201068752427" rel="noopener noreferrer"
+            target="_blank">
+            <svg class="w-4 h-4 fill-current" viewbox="0 0 24 24">
+              <path
+                d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"></path>
+            </svg>
+            <span class="whitespace-nowrap">تواصل عبر واتساب</span>
+          </a>
+          <!-- Mobile Menu Trigger -->
+          <button aria-label="القائمة"
+            class="lg:hidden p-2 rounded-lg text-white hover:bg-white/10 transition-colors"
+            id="mobileMenuBtn">
+            <span class="material-symbols-outlined text-[28px]">menu</span>
+          </button>
+        </div>
+      </div>
+      <!-- Mobile Drawer Menu -->
+      <div
+        class="hidden lg:hidden bg-[#142B4A] border-t border-white/10 px-6 py-6 space-y-4"
+        id="mobileMenu">
+        <a class="block text-brand-orange font-bold text-base"
+          href="#hero">الرئيسية</a>
+        <a
+          class="block text-gray-200 hover:text-brand-orange font-medium text-base"
+          href="#smartphones">الهواتف الذكية</a>
+        <a
+          class="block text-gray-200 hover:text-brand-orange font-medium text-base"
+          href="#laptops">اللابتوبات</a>
+        <a
+          class="block text-gray-200 hover:text-brand-orange font-medium text-base"
+          href="#categories">لابتوبات الألعاب</a>
+        <a
+          class="block text-gray-200 hover:text-brand-orange font-medium text-base"
+          href="#categories">الإكسسوارات</a>
+        <a
+          class="block text-gray-200 hover:text-brand-orange font-medium text-base"
+          href="#contact">تواصل معنا</a>
+        <div class="pt-2">
+          <a
+            class="w-full flex items-center justify-center gap-2 py-3 rounded-xl bg-brand-orange text-white font-bold"
+            href="https://wa.me/201068752427" target="_blank">
+            <span class="material-symbols-outlined text-[20px]">chat</span>
+            تواصل عبر واتساب
+          </a>
+        </div>
+      </div>
+    </header>
+    <!-- ================= SECTION 2: HERO SECTION ================= -->
+    <section
+      class="relative pt-32 pb-20 lg:pt-40 lg:pb-28 overflow-hidden bg-gradient-to-b from-[#142B4A]/5 via-transparent to-transparent"
+      id="hero">
+      <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10">
+        <div
+          class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+          <!-- Hero Right Copy (in RTL, first col) -->
+          <div class="lg:col-span-6 flex flex-col items-start text-right z-10">
+            <div
+              class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-brand-orange/15 border border-brand-orange/30 text-brand-orange mb-6">
+              <span
+                class="w-2.5 h-2.5 rounded-full bg-brand-orange animate-pulse"></span>
+              <span class="text-xs sm:text-sm font-bold tracking-wide">الجيل
+                التقني الجديد لعام 2025</span>
+            </div>
+            <h1
+              class="text-4xl sm:text-5xl lg:text-6xl font-black text-[#142B4A] leading-[1.25] tracking-tight">
+              اكتشف عالم التكنولوجيا <br />
+              <span
+                class="text-brand-orange underline decoration-brand-orange/40 decoration-wavy underline-offset-8">بين
+                يديك</span> بأرقى المواصفات.
+            </h1>
+            <p
+              class="mt-6 text-base sm:text-lg text-brand-muted leading-relaxed max-w-xl font-medium">
+              معرض شامل يستعرض أرقى وأحدث الهواتف الذكية، وأقوى أجهزة اللابتوب
+              الاحترافية الموجهة للمصممين، المبرمجين ورواد الأعمال، مع إمكانية
+              المعاينة والاستفسار الفوري المباشر.
+            </p>
+            <div
+              class="mt-8 flex flex-wrap items-center gap-4 w-full sm:w-auto">
+              <a
+                class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-xl bg-brand-orange hover:bg-brand-orangehover text-white font-bold text-base shadow-lg shadow-brand-orange/35 transition-all transform hover:-translate-y-0.5 active:scale-95"
+                href="#featured">
+                <span>استكشف المنتجات</span>
+                <span
+                  class="material-symbols-outlined text-[20px] rotate-180">arrow_forward</span>
+              </a>
+              <a
+                class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-xl bg-white hover:bg-gray-50 text-[#142B4A] font-bold text-base border-2 border-[#142B4A]/15 shadow-sm transition-all hover:-translate-y-0.5"
+                href="https://wa.me/201068752427" rel="noopener noreferrer"
+                target="_blank">
+                <span
+                  class="material-symbols-outlined text-green-600 text-[22px]">chat</span>
+                <span>تواصل معنا عبر واتساب</span>
+              </a>
+            </div>
+            <!-- Trust Badges & Metrics in Arabic -->
+            <div
+              class="mt-12 pt-8 border-t border-brand-border w-full grid grid-cols-3 gap-4 text-right">
+              <div>
+                <p
+                  class="text-2xl lg:text-3xl font-black text-[#142B4A]">100%</p>
+                <p
+                  class="text-xs sm:text-sm text-brand-muted font-semibold mt-0.5">أجهزة
+                  أصلية معتمدة</p>
+              </div>
+              <div>
+                <p
+                  class="text-2xl lg:text-3xl font-black text-[#142B4A]">+50</p>
+                <p
+                  class="text-xs sm:text-sm text-brand-muted font-semibold mt-0.5">أحدث
+                  موديلات 2025</p>
+              </div>
+              <div>
+                <p
+                  class="text-2xl lg:text-3xl font-black text-brand-orange">فوري</p>
+                <p
+                  class="text-xs sm:text-sm text-brand-muted font-semibold mt-0.5">استفسار
+                  مباشر عبر واتساب</p>
+              </div>
+            </div>
+          </div>
+          <!-- Hero Left Visual (Device Mockup) -->
+          <div class="lg:col-span-6 relative flex items-center justify-center">
+            <div
+              class="absolute -top-10 -right-10 w-72 h-72 rounded-full bg-brand-orange/15 blur-3xl pointer-events-none"></div>
+            <div
+              class="absolute -bottom-10 -left-10 w-80 h-80 rounded-full bg-[#142B4A]/10 blur-3xl pointer-events-none"></div>
+            <div
+              class="relative w-full rounded-3xl bg-white p-3 sm:p-5 shadow-2xl border border-brand-border/60">
+              <div
+                class="relative rounded-2xl overflow-hidden aspect-[16/10] sm:aspect-[4/3] bg-gray-100">
+                <img alt="معرض أجهزة تيك زون الفاخرة"
+                  class="w-full h-full object-cover transition-transform duration-700 hover:scale-105"
+                  src="./images/hero.jpg" />
+                <!-- Spec Chips -->
+                <div
+                  class="absolute top-4 right-4 px-3.5 py-1.5 rounded-full bg-white/90 backdrop-blur-md border border-white/40 shadow-sm flex items-center gap-2">
+                  <span class="w-2.5 h-2.5 rounded-full bg-brand-orange"></span>
+                  <span class="text-xs font-bold text-[#142B4A]">تيتانيوم فائق
+                    الخفة</span>
+                </div>
+                <div
+                  class="absolute bottom-4 right-4 px-4 py-2.5 rounded-xl bg-[#142B4A]/95 text-white backdrop-blur-md shadow-xl flex items-center gap-3">
+                  <div
+                    class="w-9 h-9 rounded-lg bg-brand-orange/20 flex items-center justify-center text-brand-orange">
+                    <span
+                      class="material-symbols-outlined text-[20px]">memory</span>
+                  </div>
+                  <div>
+                    <p class="text-[10px] text-gray-300 font-medium">معالجات
+                      الجيل الأحدث</p>
+                    <p class="text-xs sm:text-sm font-bold text-white">Apple M4
+                      &amp; Snapdragon 8 Gen 4</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ================= SECTION 3: SHOP BY CATEGORY ================= -->
+    <section class="py-20 bg-white border-y border-brand-border/50"
+      id="categories">
+      <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10">
+        <div
+          class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-12">
+          <div class="text-right">
+            <span
+              class="text-xs font-bold text-brand-orange tracking-widest uppercase">التصنيفات
+              الرئيسية</span>
+            <h2 class="text-3xl lg:text-4xl font-black text-[#142B4A] mt-1">تصفح
+              حسب الفئة</h2>
+            <p class="text-brand-muted text-sm sm:text-base mt-2">تشكيلة مختارة
+              بعناية تغطي احتياجات المستخدم المحترف والشغوف بالتكنولوجيا.</p>
+          </div>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Category 1: Smartphones -->
+          <div
+            class="group bg-[#F8F7F3] rounded-2xl p-5 border border-brand-border/70 hover:border-brand-orange hover:shadow-xl transition-all duration-300 flex flex-col justify-between">
+            <div>
+              <div
+                class="w-full h-44 rounded-xl overflow-hidden bg-gray-200 mb-4 relative">
+                <img alt="الهواتف الذكية"
+                  class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                  src="./images/mobile.jpg" />
+                <span
+                  class="absolute top-3 right-3 px-2.5 py-1 rounded bg-[#142B4A] text-white text-[11px] font-bold">فلاجشيب</span>
+              </div>
+              <h3
+                class="text-xl font-bold text-[#142B4A] group-hover:text-brand-orange transition-colors">الهواتف
+                الذكية</h3>
+              <p class="text-sm text-brand-muted mt-2 leading-relaxed">أحدث
+                هواتف آبل، سامسونج، وجوجل مع كاميرات سينمائية وشاشات أوليد
+                مذهلة.</p>
+            </div>
+            <a
+              class="mt-5 inline-flex items-center gap-1.5 text-sm font-bold text-brand-orange hover:gap-3 transition-all"
+              href="#smartphones">
+              <span>استعراض الهواتف</span>
+              <span
+                class="material-symbols-outlined text-[18px] rotate-180">arrow_forward</span>
+            </a>
+          </div>
+          <!-- Category 2: Laptops -->
+          <div
+            class="group bg-[#F8F7F3] rounded-2xl p-5 border border-brand-border/70 hover:border-brand-orange hover:shadow-xl transition-all duration-300 flex flex-col justify-between">
+            <div>
+              <div
+                class="w-full h-44 rounded-xl overflow-hidden bg-gray-200 mb-4 relative">
+                <img alt="أجهزة اللابتوب"
+                  class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                  src="./images/laptop.jpg" />
+                <span
+                  class="absolute top-3 right-3 px-2.5 py-1 rounded bg-[#142B4A] text-white text-[11px] font-bold">إنتاجية
+                  وأعمال</span>
+              </div>
+              <h3
+                class="text-xl font-bold text-[#142B4A] group-hover:text-brand-orange transition-colors">أجهزة
+                اللابتوب</h3>
+              <p class="text-sm text-brand-muted mt-2 leading-relaxed">أجهزة ماك
+                بوك وألترا بوك فائقة النحافة ببطاريات تدوم طوال اليوم وأداء
+                عالي.</p>
+            </div>
+            <a
+              class="mt-5 inline-flex items-center gap-1.5 text-sm font-bold text-brand-orange hover:gap-3 transition-all"
+              href="#laptops">
+              <span>استعراض اللابتوبات</span>
+              <span
+                class="material-symbols-outlined text-[18px] rotate-180">arrow_forward</span>
+            </a>
+          </div>
+          <!-- Category 3: Gaming Laptops -->
+          <div
+            class="group bg-[#F8F7F3] rounded-2xl p-5 border border-brand-border/70 hover:border-brand-orange hover:shadow-xl transition-all duration-300 flex flex-col justify-between">
+            <div>
+              <div
+                class="w-full h-44 rounded-xl overflow-hidden bg-gray-200 mb-4 relative">
+                <img alt="لابتوبات الألعاب"
+                  class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                  src="./images/laptop games.jpg" />
+                <span
+                  class="absolute top-3 right-3 px-2.5 py-1 rounded bg-brand-orange text-white text-[11px] font-bold">أداء
+                  فائق</span>
+              </div>
+              <h3
+                class="text-xl font-bold text-[#142B4A] group-hover:text-brand-orange transition-colors">لابتوبات
+                الألعاب</h3>
+              <p class="text-sm text-brand-muted mt-2 leading-relaxed">قوة
+                رسومية خارقة مع كروت RTX 4080/4090 وشاشات 240Hz لأقصى سلاسة.</p>
+            </div>
+            <a
+              class="mt-5 inline-flex items-center gap-1.5 text-sm font-bold text-brand-orange hover:gap-3 transition-all"
+              href="#laptops">
+              <span>استعراض أجهزة الجيمنج</span>
+              <span
+                class="material-symbols-outlined text-[18px] rotate-180">arrow_forward</span>
+            </a>
+          </div>
+          <!-- Category 4: Accessories -->
+          <div
+            class="group bg-[#F8F7F3] rounded-2xl p-5 border border-brand-border/70 hover:border-brand-orange hover:shadow-xl transition-all duration-300 flex flex-col justify-between">
+            <div>
+              <div
+                class="w-full h-44 rounded-xl overflow-hidden bg-gray-200 mb-4 relative">
+                <img alt="الإكسسوارات"
+                  class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                  src="./images/unnamed.jpg" />
+                <span
+                  class="absolute top-3 right-3 px-2.5 py-1 rounded bg-[#142B4A] text-white text-[11px] font-bold">إضافات
+                  مكتبية</span>
+              </div>
+              <h3
+                class="text-xl font-bold text-[#142B4A] group-hover:text-brand-orange transition-colors">الإكسسوارات
+                المتقدمة</h3>
+              <p class="text-sm text-brand-muted mt-2 leading-relaxed">منصات
+                Thunderbolt 4، شواحن GaN فائقة السرعة، وسماعات عازلة
+                للضوضاء.</p>
+            </div>
+            <a
+              class="mt-5 inline-flex items-center gap-1.5 text-sm font-bold text-brand-orange hover:gap-3 transition-all"
+              href="#contact">
+              <span>استعراض الإكسسوارات</span>
+              <span
+                class="material-symbols-outlined text-[18px] rotate-180">arrow_forward</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ================= SECTION 4: FEATURED PRODUCTS GRID ================= -->
+    <section class="py-20 bg-[#F8F7F3]" id="featured">
+      <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10">
+        <div
+          class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
+          <div class="text-right">
+            <span
+              class="text-xs font-bold text-brand-orange tracking-widest uppercase">مختارات
+              النخبة</span>
+            <h2
+              class="text-3xl lg:text-4xl font-black text-[#142B4A] mt-1">المنتجات
+              المميزة</h2>
+            <p class="text-brand-muted text-sm sm:text-base mt-2">نخبة الأجهزة
+              الأكثر طلباً ومواصفات رائدة لعام 2025.</p>
+          </div>
+        </div>
+        <!-- 4 Products Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Product 1: iPhone 17 Pro -->
+          <div
+            class="bg-white rounded-2xl p-5 border border-brand-border/80 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span
+                  class="px-2.5 py-1 rounded-md bg-brand-orange text-white text-xs font-extrabold">خصم
+                  خاص</span>
+                <span class="text-xs font-semibold text-brand-muted">آبل
+                  الأصلية</span>
+              </div>
+              <div
+                class="w-full h-52 rounded-xl bg-[#F8F7F3] overflow-hidden p-2 flex items-center justify-center">
+                <img alt="iPhone 17 Pro"
+                  class="h-full object-contain group-hover:scale-105 transition-transform duration-500"
+                  src="./images/mobile.jpg" />
+              </div>
+              <h3 class="text-lg font-bold text-[#142B4A] mt-4">iPhone 17
+                Pro</h3>
+              <p class="text-xs text-brand-muted mt-1">معالج A19 Pro • تيتانيوم
+                خام • كاميرا 48MP بروكاميرا</p>
+              <div class="flex flex-wrap gap-1.5 mt-3">
+                <span
+                  class="px-2 py-0.5 rounded bg-gray-100 text-[11px] font-semibold text-gray-700">256
+                  جيجابايت</span>
+                <span
+                  class="px-2 py-0.5 rounded bg-gray-100 text-[11px] font-semibold text-gray-700">شاشة
+                  6.3" 120Hz</span>
+              </div>
+            </div>
+            <div class="mt-6 pt-4 border-t border-brand-border">
+              <div class="flex items-baseline justify-between mb-3">
+                <span class="text-xs text-brand-muted">السعر التقريبي</span>
+                <span class="text-xl font-black text-[#142B4A]">1,199 $</span>
+              </div>
+              <div class="grid grid-cols-2 gap-2">
+                <button
+                  class="w-full py-2.5 rounded-lg bg-[#142B4A] hover:bg-[#0B1A2F] text-white text-xs font-bold transition-colors"
+                  onclick="openModal({
+                  title: 'iPhone 17 Pro',
+                  image: './images/mobile.jpg',
+                  price: '1,199 $',
+                  desc: 'الهاتف الأقوى من شركة آبل بتصميم من التيتانيوم الطبيعي من الدرجة الخامسة ومعالج A19 Pro الجديد كلياً الذي يقدم أفضل أداء لمعالجة الرسوميات والذكاء الاصطناعي مع نظام كاميرات احترافي بدقة 48 ميجابكسل.',
+                  specs: [
+                    { label: 'الشاشة', val: '6.3 بوصة Super Retina XDR OLED بتردد 120Hz' },
+                    { label: 'المعالج', val: 'Apple A19 Pro سداسي النواة بدقة تصنيع 2 نانومتر' },
+                    { label: 'الذاكرة العشوائية', val: '12 جيجابايت موحدة' },
+                    { label: 'سعة التخزين', val: '256GB / 512GB / 1TB NVMe' },
+                    { label: 'الكاميرا', val: 'ثلاثية: 48MP رئيسية + 48MP واسعة + 48MP تقريب 5X' },
+                    { label: 'البطارية والشحن', val: 'تدوم حتى 28 ساعة تشغيل فيديو مع شحن سريع 35W' }
+                  ]
+                })">
+                  عرض التفاصيل
+                </button>
+                <a
+                  class="w-full py-2.5 rounded-lg bg-green-600 hover:bg-green-700 text-white text-xs font-bold flex items-center justify-center gap-1 transition-colors"
+                  href="https://wa.me/201068752427?text=مرحباً،%20أود%20الاستفسار%20عن%20سعر%20وتوافر%20هاتف%20iPhone%2017%20Pro"
+                  target="_blank">
+                  <span>واتساب</span>
+                </a>
+              </div>
+            </div>
+          </div>
+          <!-- Product 2: Samsung Galaxy S25 Ultra -->
+          <div
+            class="bg-white rounded-2xl p-5 border border-brand-border/80 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span
+                  class="px-2.5 py-1 rounded-md bg-brand-orange text-white text-xs font-extrabold">الأكثر
+                  طلباً</span>
+                <span class="text-xs font-semibold text-brand-muted">سامسونج
+                  الأصلية</span>
+              </div>
+              <div
+                class="w-full h-52 rounded-xl bg-[#F8F7F3] overflow-hidden p-2 flex items-center justify-center">
+                <img alt="Galaxy S25 Ultra"
+                  class="h-full object-contain group-hover:scale-105 transition-transform duration-500"
+                  src="./images/mobile1.jpg" />
+              </div>
+              <h3 class="text-lg font-bold text-[#142B4A] mt-4">Galaxy S25
+                Ultra</h3>
+              <p class="text-xs text-brand-muted mt-1">Snapdragon 8 Gen 4 • قلم
+                S-Pen مدمج • 200MP</p>
+              <div class="flex flex-wrap gap-1.5 mt-3">
+                <span
+                  class="px-2 py-0.5 rounded bg-gray-100 text-[11px] font-semibold text-gray-700">512
+                  جيجابايت</span>
+                <span
+                  class="px-2 py-0.5 rounded bg-gray-100 text-[11px] font-semibold text-gray-700">شاشة
+                  6.9" Dynamic</span>
+              </div>
+            </div>
+            <div class="mt-6 pt-4 border-t border-brand-border">
+              <div class="flex items-baseline justify-between mb-3">
+                <span class="text-xs text-brand-muted">السعر التقريبي</span>
+                <span class="text-xl font-black text-[#142B4A]">1,299 $</span>
+              </div>
+              <div class="grid grid-cols-2 gap-2">
+                <button
+                  class="w-full py-2.5 rounded-lg bg-[#142B4A] hover:bg-[#0B1A2F] text-white text-xs font-bold transition-colors"
+                  onclick="openModal({
+                  title: 'Samsung Galaxy S25 Ultra',
+                  image: './images/mobile1.jpg',
+                  price: '1,299 $',
+                  desc: 'هاتف الأندرويد الأقوى عالمياً المزود بتقنيات Galaxy AI المتطورة مع إطار من التيتانيوم المقاوم للخدوش وقلم S Pen المدمج وشاشة مسطحة خالية من الانعكاسات.',
+                  specs: [
+                    { label: 'الشاشة', val: '6.9 بوصة Dynamic LTPO AMOLED 2X بدقة QHD+' },
+                    { label: 'المعالج', val: 'Qualcomm Snapdragon 8 Gen 4 For Galaxy' },
+                    { label: 'الذاكرة العشوائية', val: '16 جيجابايت LPDDR5X' },
+                    { label: 'سعة التخزين', val: '512 جيجابايت UFS 4.0' },
+                    { label: 'الكاميرا', val: 'رئيسية 200MP + بيرسكوب 50MP + واسعة 50MP' },
+                    { label: 'البطارية والشحن', val: '5000mAh مع شحن سريع 45W وشحن لاسلكي' }
+                  ]
+                })">
+                  عرض التفاصيل
+                </button>
+                <a
+                  class="w-full py-2.5 rounded-lg bg-green-600 hover:bg-green-700 text-white text-xs font-bold flex items-center justify-center gap-1 transition-colors"
+                  href="https://wa.me/201068752427?text=مرحباً،%20أود%20الاستفسار%20عن%20Samsung%20Galaxy%20S25%20Ultra"
+                  target="_blank">
+                  <span>واتساب</span>
+                </a>
+              </div>
+            </div>
+          </div>
+          <!-- Product 3: MacBook Pro 16" -->
+          <div
+            class="bg-white rounded-2xl p-5 border border-brand-border/80 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span
+                  class="px-2.5 py-1 rounded-md bg-[#142B4A] text-white text-xs font-bold">خيار
+                  المحترفين</span>
+                <span class="text-xs font-semibold text-brand-muted">Apple
+                  Silicon</span>
+              </div>
+              <div
+                class="w-full h-52 rounded-xl bg-[#F8F7F3] overflow-hidden p-2 flex items-center justify-center">
+                <img alt="MacBook Pro 16"
+                  class="h-full object-contain group-hover:scale-105 transition-transform duration-500"
+                  src="./images/laptop.jpg" />
+              </div>
+              <h3 class="text-lg font-bold text-[#142B4A] mt-4">MacBook Pro
+                16"</h3>
+              <p class="text-xs text-brand-muted mt-1">شريحة M4 Max • ذاكرة 36GB
+                • شاشة Liquid Retina XDR</p>
+              <div class="flex flex-wrap gap-1.5 mt-3">
+                <span
+                  class="px-2 py-0.5 rounded bg-gray-100 text-[11px] font-semibold text-gray-700">1
+                  تيرابايت SSD</span>
+                <span
+                  class="px-2 py-0.5 rounded bg-gray-100 text-[11px] font-semibold text-gray-700">بطارية
+                  22 ساعة</span>
+              </div>
+            </div>
+            <div class="mt-6 pt-4 border-t border-brand-border">
+              <div class="flex items-baseline justify-between mb-3">
+                <span class="text-xs text-brand-muted">السعر التقريبي</span>
+                <span class="text-xl font-black text-[#142B4A]">2,499 $</span>
+              </div>
+              <div class="grid grid-cols-2 gap-2">
+                <button
+                  class="w-full py-2.5 rounded-lg bg-[#142B4A] hover:bg-[#0B1A2F] text-white text-xs font-bold transition-colors"
+                  onclick="openModal({
+                  title: 'MacBook Pro 16 بوصة (M4 Max)',
+                  image: './images/laptop.jpg',
+                  price: '2,499 $',
+                  desc: 'محطة العمل المحمولة الأقوى للمبرمجين وصناع المحتوى ومصممي المؤثرات ثلاثية الأبعاد بفضل شريحة M4 Max الخارقة وتبريد هادئ وشاشة Liquid Retina XDR بسطوع 1600 شمعة.',
+                  specs: [
+                    { label: 'الشاشة', val: '16.2 بوصة Liquid Retina XDR بدقة 3456x2234 بتردد 120Hz' },
+                    { label: 'المعالج', val: 'Apple M4 Max مع 14 نواة للمعالج و 32 نواة للرسومات' },
+                    { label: 'الذاكرة العشوائية', val: '36 جيجابايت ذاكرة موحدة فائقة السرعة' },
+                    { label: 'التخزين الداخلي', val: '1 تيرابايت SSD بسرعة قراءة تصل إلى 7400 MB/s' },
+                    { label: 'المنافذ', val: '3 منافذ Thunderbolt 4 / USB-C، منفذ HDMI، منفذ SDXC' },
+                    { label: 'البطارية', val: 'بطارية تدوم حتى 22 ساعة مع شاحن MagSafe 3 بقدرة 140W' }
+                  ]
+                })">
+                  عرض التفاصيل
+                </button>
+                <a
+                  class="w-full py-2.5 rounded-lg bg-green-600 hover:bg-green-700 text-white text-xs font-bold flex items-center justify-center gap-1 transition-colors"
+                  href="https://wa.me/201068752427?text=مرحباً،%20أود%20الاستفسار%20عن%20لابتوب%20MacBook%20Pro%2016"
+                  target="_blank">
+                  <span>واتساب</span>
+                </a>
+              </div>
+            </div>
+          </div>
+          <!-- Product 4: ASUS ROG Strix SCAR 18 -->
+          <div
+            class="bg-white rounded-2xl p-5 border border-brand-border/80 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span
+                  class="px-2.5 py-1 rounded-md bg-brand-orange text-white text-xs font-bold">وحش
+                  الجيمنج</span>
+                <span class="text-xs font-semibold text-brand-muted">ROG
+                  Series</span>
+              </div>
+              <div
+                class="w-full h-52 rounded-xl bg-[#F8F7F3] overflow-hidden p-2 flex items-center justify-center">
+                <img alt="ASUS ROG Strix"
+                  class="h-full object-contain group-hover:scale-105 transition-transform duration-500"
+                  src="./images/laptop games.jpg" />
+              </div>
+              <h3 class="text-lg font-bold text-[#142B4A] mt-4">ROG Strix SCAR
+                18</h3>
+              <p class="text-xs text-brand-muted mt-1">Intel i9-14900HX • كرت
+                RTX 4090 • شاشة 240Hz</p>
+              <div class="flex flex-wrap gap-1.5 mt-3">
+                <span
+                  class="px-2 py-0.5 rounded bg-gray-100 text-[11px] font-semibold text-gray-700">32GB
+                  RAM DDR5</span>
+                <span
+                  class="px-2 py-0.5 rounded bg-gray-100 text-[11px] font-semibold text-gray-700">تبريد
+                  سائل Tri-Fan</span>
+              </div>
+            </div>
+            <div class="mt-6 pt-4 border-t border-brand-border">
+              <div class="flex items-baseline justify-between mb-3">
+                <span class="text-xs text-brand-muted">السعر التقريبي</span>
+                <span class="text-xl font-black text-[#142B4A]">2,899 $</span>
+              </div>
+              <div class="grid grid-cols-2 gap-2">
+                <button
+                  class="w-full py-2.5 rounded-lg bg-[#142B4A] hover:bg-[#0B1A2F] text-white text-xs font-bold transition-colors"
+                  onclick="openModal({
+                  title: 'ASUS ROG Strix SCAR 18',
+                  image: './images/laptop games.jpg',
+                  price: '2,899 $',
+                  desc: 'أقوى لابتوب ألعاب متطور بمقاس 18 بوصة، يجمع بين معالج إنتل الخارق وكارت الشاشة الأقوى عالمياً RTX 4090 بنظام تبريد مبتكر بالمعدن السائل لضمان أعلى أداء في كل الألعاب الحديثة وتطبيقات الجرافيك.',
+                  specs: [
+                    { label: 'الشاشة', val: '18 بوصة ROG Nebula Display 2.5K بتردد 240Hz وسرعة 3ms' },
+                    { label: 'المعالج', val: 'Intel Core i9-14900HX بـ 24 نواة وسرعة تصل لـ 5.8 GHz' },
+                    { label: 'كرت الشاشة', val: 'NVIDIA GeForce RTX 4090 بسعة 16GB GDDR6 (175W)' },
+                    { label: 'الذاكرة العشوائية', val: '32 جيجابايت DDR5 بتردد 5600MHz (قابلة للترقية)' },
+                    { label: 'التخزين', val: '2 تيرابايت PCIe 4.0 NVMe M.2 SSD في وضع RAID 0' },
+                    { label: 'التبريد', val: 'تقنية Tri-Fan مع مادة Conductonaut Extreme للمعدن السائل' }
+                  ]
+                })">
+                  عرض التفاصيل
+                </button>
+                <a
+                  class="w-full py-2.5 rounded-lg bg-green-600 hover:bg-green-700 text-white text-xs font-bold flex items-center justify-center gap-1 transition-colors"
+                  href="https://wa.me/201068752427?text=مرحباً،%20أود%20الاستفسار%20عن%20لابتوب%20ROG%20Strix%20SCAR%2018"
+                  target="_blank">
+                  <span>واتساب</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ================= SECTION 5: DEDICATED SMARTPHONES SECTION ================= -->
+    <section class="py-20 bg-white border-t border-brand-border/60"
+      id="smartphones">
+      <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10">
+        <div
+          class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
+          <div class="text-right">
+            <div
+              class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-orange/10 text-brand-orange font-bold text-xs mb-2">
+              <span>قسم متخصص</span>
+            </div>
+            <h2 class="text-3xl lg:text-4xl font-black text-[#142B4A]">قسم
+              الهواتف الذكية الرائدة</h2>
+            <p class="text-brand-muted text-sm sm:text-base mt-2">مواصفات دقيقة
+              للهواتف الأحدث في العالم مع توضيح الشاشات والذاكرة وقدرات
+              الكاميرات.</p>
+          </div>
+        </div>
+        <!-- Smartphone Showcase Cards -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <!-- Phone 1: iPhone 17 Pro Max -->
+          <div
+            class="bg-[#F8F7F3] rounded-3xl p-6 border border-brand-border hover:shadow-xl transition-all duration-300 flex flex-col justify-between">
+            <div>
+              <div
+                class="relative w-full h-64 rounded-2xl bg-white overflow-hidden flex items-center justify-center p-4 mb-6">
+                <img alt="iPhone 17 Pro Max"
+                  class="h-full object-contain hover:scale-105 transition-transform duration-500"
+                  src="./images/mobile1.jpg" />
+                <span
+                  class="absolute top-3 right-3 px-3 py-1 rounded-full bg-[#142B4A] text-white text-xs font-bold">الشاشة
+                  الأكبر 6.9"</span>
+              </div>
+              <h3 class="text-2xl font-black text-[#142B4A]">iPhone 17 Pro
+                Max</h3>
+              <p class="text-sm text-brand-muted mt-1 font-medium">تصميم
+                التيتانيوم المصقول مع زر التقاط الصور الميكانيكي الجديد.</p>
+              <!-- Technical Spec Grid -->
+              <div class="mt-6 space-y-2.5">
+                <div
+                  class="flex items-center justify-between text-xs py-1.5 border-b border-brand-border">
+                  <span class="text-brand-muted font-medium">الشاشة:</span>
+                  <span class="font-bold text-[#142B4A]">6.9" Super Retina XDR
+                    OLED (120Hz)</span>
+                </div>
+                <div
+                  class="flex items-center justify-between text-xs py-1.5 border-b border-brand-border">
+                  <span class="text-brand-muted font-medium">المعالج:</span>
+                  <span class="font-bold text-[#142B4A]">Apple A19 Pro
+                    (2nm)</span>
+                </div>
+                <div
+                  class="flex items-center justify-between text-xs py-1.5 border-b border-brand-border">
+                  <span class="text-brand-muted font-medium">الذاكرة &amp;
+                    التخزين:</span>
+                  <span class="font-bold text-[#142B4A]">12GB RAM | 512GB</span>
+                </div>
+                <div
+                  class="flex items-center justify-between text-xs py-1.5 border-b border-brand-border">
+                  <span class="text-brand-muted font-medium">الكاميرات:</span>
+                  <span class="font-bold text-[#142B4A]">48MP + 48MP + 48MP (زوم
+                    بصري 5x)</span>
+                </div>
+              </div>
+            </div>
+            <div class="mt-8 pt-4">
+              <div class="flex items-center justify-between mb-4">
+                <span class="text-xs text-brand-muted font-bold">السعر
+                  التقديري</span>
+                <span class="text-2xl font-black text-brand-orange">1,399
+                  $</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <button
+                  class="flex-1 py-3 rounded-xl bg-[#142B4A] hover:bg-[#0B1A2F] text-white text-xs font-bold transition-colors"
+                  onclick="openModal({
+                  title: 'iPhone 17 Pro Max (512GB)',
+                  image: './images/mobile1.jpg',
+                  price: '1,399 $',
+                  desc: 'الهاتف الأبرز لعام 2025 مع أكبر شاشة في تاريخ هواتف آيفون بحجم 6.9 بوصة وحواف شبه معدومة، مع دعم تسجيل الفيديو بدقة 4K ProRes بمعدل 120 إطاراً في الثانية.',
+                  specs: [
+                    { label: 'الشاشة', val: '6.9 بوصة Super Retina XDR بتقنية ProMotion وAlways-On' },
+                    { label: 'المعالج', val: 'A19 Pro مع محرك عصبي بـ 16 نواة للذكاء الاصطناعي' },
+                    { label: 'الرام والتخزين', val: '12GB ذاكرة رام، 512GB سعة تخزينية سريعة' },
+                    { label: 'الكاميرا الخلفية', val: 'ثلاثية بدقة 48 ميجابكسل لجميع العدسات' },
+                    { label: 'الكاميرا الأمامية', val: '12 ميجابكسل TrueDepth مع ضبط تلقائي للفوكس' },
+                    { label: 'البطارية', val: 'أطول عمر بطارية في هاتف آيفون (حتى 33 ساعة فيديو)' }
+                  ]
+                })">
+                  عرض التفاصيل
+                </button>
+                <a
+                  class="px-5 py-3 rounded-xl bg-brand-orange hover:bg-brand-orangehover text-white text-xs font-bold flex items-center justify-center gap-1.5 transition-colors"
+                  href="https://wa.me/201068752427?text=مرحباً،%20أستفسر%20عن%20iPhone%2017%20Pro%20Max"
+                  target="_blank">
+                  <span>تواصل عبر واتساب</span>
+                </a>
+              </div>
+            </div>
+          </div>
+          <!-- Phone 2: Google Pixel 9 Pro XL -->
+          <div
+            class="bg-[#F8F7F3] rounded-3xl p-6 border border-brand-border hover:shadow-xl transition-all duration-300 flex flex-col justify-between">
+            <div>
+              <div
+                class="relative w-full h-64 rounded-2xl bg-white overflow-hidden flex items-center justify-center p-4 mb-6">
+                <img alt="Google Pixel 9 Pro XL"
+                  class="h-full object-contain hover:scale-105 transition-transform duration-500"
+                  src="./images/9 pro.jpg" />
+                <span
+                  class="absolute top-3 right-3 px-3 py-1 rounded-full bg-[#142B4A] text-white text-xs font-bold">Gemini
+                  AI مدمج</span>
+              </div>
+              <h3 class="text-2xl font-black text-[#142B4A]">Pixel 9 Pro XL</h3>
+              <p class="text-sm text-brand-muted mt-1 font-medium">تجربة أندرويد
+                الخام النقية مع أقوى خوارزميات تصوير بالذكاء الاصطناعي.</p>
+              <!-- Technical Spec Grid -->
+              <div class="mt-6 space-y-2.5">
+                <div
+                  class="flex items-center justify-between text-xs py-1.5 border-b border-brand-border">
+                  <span class="text-brand-muted font-medium">الشاشة:</span>
+                  <span class="font-bold text-[#142B4A]">6.8" Super Actua OLED
+                    (3000 nits)</span>
+                </div>
+                <div
+                  class="flex items-center justify-between text-xs py-1.5 border-b border-brand-border">
+                  <span class="text-brand-muted font-medium">المعالج:</span>
+                  <span class="font-bold text-[#142B4A]">Google Tensor G4 +
+                    Titan M2</span>
+                </div>
+                <div
+                  class="flex items-center justify-between text-xs py-1.5 border-b border-brand-border">
+                  <span class="text-brand-muted font-medium">الذاكرة &amp;
+                    التخزين:</span>
+                  <span class="font-bold text-[#142B4A]">16GB RAM | 256GB</span>
+                </div>
+                <div
+                  class="flex items-center justify-between text-xs py-1.5 border-b border-brand-border">
+                  <span class="text-brand-muted font-medium">الكاميرات:</span>
+                  <span class="font-bold text-[#142B4A]">50MP رئيسية + 48MP زوم
+                    5x + 48MP فائقة الاتساع</span>
+                </div>
+              </div>
+            </div>
+            <div class="mt-8 pt-4">
+              <div class="flex items-center justify-between mb-4">
+                <span class="text-xs text-brand-muted font-bold">السعر
+                  التقديري</span>
+                <span class="text-2xl font-black text-brand-orange">1,099
+                  $</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <button
+                  class="flex-1 py-3 rounded-xl bg-[#142B4A] hover:bg-[#0B1A2F] text-white text-xs font-bold transition-colors"
+                  onclick="openModal({
+                  title: 'Google Pixel 9 Pro XL',
+                  image: './images/9 pro.jpg',
+                  price: '1,099 $',
+                  desc: 'أحدث تحفة من جوجل بنظام كاميرات فوتوغرافي استثنائي ودعم ذكاء اصطناعي Gemini Nano يعمل مباشرة من الجهاز مع 7 سنوات كاملة من التحديثات الأمنية وتحديثات أندرويد.',
+                  specs: [
+                    { label: 'الشاشة', val: '6.8 بوصة LTPO OLED بسطوع استثنائي يصل إلى 3000 شمعة' },
+                    { label: 'المعالج', val: 'Google Tensor G4 مصمم خصيصاً للذكاء الاصطناعي' },
+                    { label: 'الذاكرة العشوائية', val: '16 جيجابايت لتشغيل النماذج اللغوية محلياً' },
+                    { label: 'ميزات التصوير', val: 'ميزة Add Me، ومحرر Magic Editor المتقدم للصور' },
+                    { label: 'البطارية والشحن', val: '5060mAh مع شحن سريع 37W وشحن لاسلكي سريع' }
+                  ]
+                })">
+                  عرض التفاصيل
+                </button>
+                <a
+                  class="px-5 py-3 rounded-xl bg-brand-orange hover:bg-brand-orangehover text-white text-xs font-bold flex items-center justify-center gap-1.5 transition-colors"
+                  href="https://wa.me/201068752427?text=مرحباً،%20أستفسر%20عن%20Google%20Pixel%209%20Pro%20XL"
+                  target="_blank">
+                  <span>تواصل عبر واتساب</span>
+                </a>
+              </div>
+            </div>
+          </div>
+          <!-- Phone 3: Xiaomi 15 Ultra Leica -->
+          <div
+            class="bg-[#F8F7F3] rounded-3xl p-6 border border-brand-border hover:shadow-xl transition-all duration-300 flex flex-col justify-between">
+            <div>
+              <div
+                class="relative w-full h-64 rounded-2xl bg-white overflow-hidden flex items-center justify-center p-4 mb-6">
+                <img alt="Xiaomi 15 Ultra"
+                  class="h-full object-contain hover:scale-105 transition-transform duration-500"
+                  src="./images/15 ultra.jpg" />
+                <span
+                  class="absolute top-3 right-3 px-3 py-1 rounded-full bg-brand-orange text-white text-xs font-bold">بصريات
+                  لايكا 1-inch</span>
+              </div>
+              <h3 class="text-2xl font-black text-[#142B4A]">Xiaomi 15
+                Ultra</h3>
+              <p class="text-sm text-brand-muted mt-1 font-medium">كاميرا
+                احترافية بهيئة هاتف ذكي بالتعاون التقني مع عملاق البصريات
+                Leica.</p>
+              <!-- Technical Spec Grid -->
+              <div class="mt-6 space-y-2.5">
+                <div
+                  class="flex items-center justify-between text-xs py-1.5 border-b border-brand-border">
+                  <span class="text-brand-muted font-medium">الشاشة:</span>
+                  <span class="font-bold text-[#142B4A]">6.73" AMOLED WQHD+
+                    (1-120Hz)</span>
+                </div>
+                <div
+                  class="flex items-center justify-between text-xs py-1.5 border-b border-brand-border">
+                  <span class="text-brand-muted font-medium">المعالج:</span>
+                  <span class="font-bold text-[#142B4A]">Snapdragon 8 Gen
+                    4</span>
+                </div>
+                <div
+                  class="flex items-center justify-between text-xs py-1.5 border-b border-brand-border">
+                  <span class="text-brand-muted font-medium">الذاكرة &amp;
+                    التخزين:</span>
+                  <span class="font-bold text-[#142B4A]">16GB RAM | 512GB</span>
+                </div>
+                <div
+                  class="flex items-center justify-between text-xs py-1.5 border-b border-brand-border">
+                  <span class="text-brand-muted font-medium">الكاميرات:</span>
+                  <span class="font-bold text-[#142B4A]">مستشعر 1 بوصة 50MP +
+                    200MP بيرسكوب</span>
+                </div>
+              </div>
+            </div>
+            <div class="mt-8 pt-4">
+              <div class="flex items-center justify-between mb-4">
+                <span class="text-xs text-brand-muted font-bold">السعر
+                  التقديري</span>
+                <span class="text-2xl font-black text-brand-orange">1,149
+                  $</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <button
+                  class="flex-1 py-3 rounded-xl bg-[#142B4A] hover:bg-[#0B1A2F] text-white text-xs font-bold transition-colors"
+                  onclick="openModal({
+                  title: 'Xiaomi 15 Ultra (Leica Edition)',
+                  image: './images/15 ultra.jpg',
+                  price: '1,149 $',
+                  desc: 'هاتف التصوير الأكثر تطوراً المزود بمستشعر ضخم مقاس 1 بوصة وعدسات Leica Summilux المتطورة مع سرعة شحن خارقة تصل إلى 90 واط.',
+                  specs: [
+                    { label: 'الشاشة', val: '6.73 بوصة LTPO AMOLED بدقة 2K وسطوع 3000 شمعة' },
+                    { label: 'المعالج', val: 'Snapdragon 8 Gen 4 مع تبريد حلقي سائل IceLoop' },
+                    { label: 'نظام الكاميرات', val: 'عدسة رئيسية 50MP بحجم 1 بوصة + بيرسكوب 200MP' },
+                    { label: 'الشحن السلكي', val: 'شاحن جداري 90W يشحن البطارية بالكامل في 33 دقيقة' },
+                    { label: 'الشحن اللاسلكي', val: 'شحن لاسلكي فائق السرعة 80W' }
+                  ]
+                })">
+                  عرض التفاصيل
+                </button>
+                <a
+                  class="px-5 py-3 rounded-xl bg-brand-orange hover:bg-brand-orangehover text-white text-xs font-bold flex items-center justify-center gap-1.5 transition-colors"
+                  href="https://wa.me/201068752427?text=مرحباً،%20أستفسر%20عن%20Xiaomi%2015%20Ultra"
+                  target="_blank">
+                  <span>تواصل عبر واتساب</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ================= SECTION 6: DEDICATED LAPTOPS SECTION ================= -->
+    <section class="py-20 bg-[#F8F7F3]" id="laptops">
+      <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10">
+        <div
+          class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
+          <div class="text-right">
+            <div
+              class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#142B4A]/10 text-[#142B4A] font-bold text-xs mb-2">
+              <span>محطات العمل والإنتاجية</span>
+            </div>
+            <h2 class="text-3xl lg:text-4xl font-black text-[#142B4A]">قسم أجهزة
+              اللابتوب الاحترافية</h2>
+            <p class="text-brand-muted text-sm sm:text-base mt-2">حلول حوسبة
+              متكاملة لبيئات العمل، البرمجة، الجرافيك والألعاب بمواصفات واضحة
+              ودقيقة.</p>
+          </div>
+        </div>
+        <!-- 3 Laptops Cards -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <!-- Laptop 1: Dell XPS 15 OLED -->
+          <div
+            class="bg-white rounded-3xl p-6 border border-brand-border/70 hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+            <div>
+              <div
+                class="relative w-full h-56 rounded-2xl bg-gray-100 overflow-hidden mb-5">
+                <img alt="Dell XPS 15"
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  src="./images/dell.jpg" />
+                <span
+                  class="absolute top-3 right-3 px-3 py-1 rounded-md bg-[#142B4A] text-white text-xs font-bold">خيار
+                  المبدعين</span>
+              </div>
+              <div class="flex items-center gap-2 mb-3">
+                <span
+                  class="px-2.5 py-1 rounded bg-[#F8F7F3] text-xs font-bold text-[#142B4A]">شاشة
+                  15.6" 3.5K OLED</span>
+                <span
+                  class="px-2.5 py-1 rounded bg-[#F8F7F3] text-xs font-bold text-brand-orange">بطارية
+                  14 ساعة</span>
+              </div>
+              <h3 class="text-xl font-bold text-[#142B4A]">Dell XPS 15 OLED</h3>
+              <p class="text-xs text-brand-muted mt-2 leading-relaxed">توازن
+                مثالي بين الأناقة المعدنية وشاشة OLED ذات التدرج اللوني الواسع
+                مع كرت شاشة RTX منفصل للمونتاج والتصميم.</p>
+              <div class="mt-5 space-y-2 text-xs">
+                <div class="flex justify-between py-1 border-b border-gray-100">
+                  <span class="text-gray-500">المعالج:</span>
+                  <span class="font-bold text-gray-800">Intel Core i7-13700H (14
+                    Cores)</span>
+                </div>
+                <div class="flex justify-between py-1 border-b border-gray-100">
+                  <span class="text-gray-500">الرام:</span>
+                  <span class="font-bold text-gray-800">32GB DDR5 5200MHz</span>
+                </div>
+                <div class="flex justify-between py-1 border-b border-gray-100">
+                  <span class="text-gray-500">التخزين:</span>
+                  <span class="font-bold text-gray-800">1TB NVMe PCIe 4.0
+                    SSD</span>
+                </div>
+                <div class="flex justify-between py-1 border-b border-gray-100">
+                  <span class="text-gray-500">كرت الشاشة:</span>
+                  <span class="font-bold text-gray-800">NVIDIA GeForce RTX 4060
+                    (8GB)</span>
+                </div>
+              </div>
+            </div>
+            <div class="mt-6 pt-4 border-t border-brand-border">
+              <div class="flex items-center justify-between mb-4">
+                <span class="text-xs text-brand-muted font-bold">السعر
+                  التقريبي</span>
+                <span class="text-2xl font-black text-[#142B4A]">1,749 $</span>
+              </div>
+              <div class="grid grid-cols-2 gap-2">
+                <button
+                  class="py-2.5 rounded-lg bg-[#142B4A] hover:bg-[#0B1A2F] text-white text-xs font-bold transition-colors"
+                  onclick="openModal({
+                  title: 'Dell XPS 15 OLED',
+                  image: './images/dell.jpg',
+                  price: '1,749 $',
+                  desc: 'لابتوب ديل الرائد بهيكل مدمج من الألومنيوم المشغول ومسند يد من ألياف الكربون وشاشة OLED غامرة بدقة 3.5K تدعم اللمس.',
+                  specs: [
+                    { label: 'الشاشة', val: '15.6 بوصة 3.5K (3456x2160) OLED InfinityEdge تعمل باللمس' },
+                    { label: 'المعالج', val: 'Intel Core i7-13700H الجيل الثالث عشر بـ 14 نواة' },
+                    { label: 'الرام', val: '32GB DDR5 5200MHz ثنائي القناة (قابل للترقية إلى 64GB)' },
+                    { label: 'التخزين', val: '1TB M.2 PCIe NVMe SSD' },
+                    { label: 'كرت الرسوميات', val: 'NVIDIA GeForce RTX 4060 بذاكرة 8GB GDDR6' },
+                    { label: 'الوزن والخامات', val: '1.92 كجم، هيكل ألومنيوم وألياف كربون' }
+                  ]
+                })">
+                  عرض التفاصيل
+                </button>
+                <a
+                  class="py-2.5 rounded-lg bg-brand-orange hover:bg-brand-orangehover text-white text-xs font-bold text-center transition-colors"
+                  href="https://wa.me/201068752427?text=مرحباً،%20أستفسر%20عن%20لابتوب%20Dell%20XPS%2015"
+                  target="_blank">
+                  استفسر عبر واتساب
+                </a>
+              </div>
+            </div>
+          </div>
+          <!-- Laptop 2: ThinkPad X1 Carbon Gen 12 -->
+          <div
+            class="bg-white rounded-3xl p-6 border border-brand-border/70 hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+            <div>
+              <div
+                class="relative w-full h-56 rounded-2xl bg-gray-100 overflow-hidden mb-5">
+                <img alt="ThinkPad X1 Carbon"
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  src="./images/thinkpad.jpg" />
+                <span
+                  class="absolute top-3 right-3 px-3 py-1 rounded-md bg-brand-orange text-white text-xs font-bold">الأخف
+                  وزناً (1.09 كجم)</span>
+              </div>
+              <div class="flex items-center gap-2 mb-3">
+                <span
+                  class="px-2.5 py-1 rounded bg-[#F8F7F3] text-xs font-bold text-[#142B4A]">شاشة
+                  14" 2.8K OLED</span>
+                <span
+                  class="px-2.5 py-1 rounded bg-[#F8F7F3] text-xs font-bold text-[#142B4A]">معايير
+                  عسكرية MIL-SPEC</span>
+              </div>
+              <h3 class="text-xl font-bold text-[#142B4A]">ThinkPad X1 Carbon
+                Gen 12</h3>
+              <p class="text-xs text-brand-muted mt-2 leading-relaxed">لابتوب
+                الأعمال الأول عالمياً لرجال الأعمال والمديرين التنفيذيين بأعلى
+                معايير الأمان ولوحة المفاتيح الأسطورية.</p>
+              <div class="mt-5 space-y-2 text-xs">
+                <div class="flex justify-between py-1 border-b border-gray-100">
+                  <span class="text-gray-500">المعالج:</span>
+                  <span class="font-bold text-gray-800">Intel Core Ultra 7 155H
+                    مع NPU</span>
+                </div>
+                <div class="flex justify-between py-1 border-b border-gray-100">
+                  <span class="text-gray-500">الرام:</span>
+                  <span class="font-bold text-gray-800">32GB LPDDR5x
+                    6400MHz</span>
+                </div>
+                <div class="flex justify-between py-1 border-b border-gray-100">
+                  <span class="text-gray-500">التخزين:</span>
+                  <span class="font-bold text-gray-800">1TB SSD Gen4
+                    Performance</span>
+                </div>
+                <div class="flex justify-between py-1 border-b border-gray-100">
+                  <span class="text-gray-500">كرت الشاشة:</span>
+                  <span class="font-bold text-gray-800">Intel Arc Graphics
+                    المدمج</span>
+                </div>
+              </div>
+            </div>
+            <div class="mt-6 pt-4 border-t border-brand-border">
+              <div class="flex items-center justify-between mb-4">
+                <span class="text-xs text-brand-muted font-bold">السعر
+                  التقريبي</span>
+                <span class="text-2xl font-black text-[#142B4A]">1,599 $</span>
+              </div>
+              <div class="grid grid-cols-2 gap-2">
+                <button
+                  class="py-2.5 rounded-lg bg-[#142B4A] hover:bg-[#0B1A2F] text-white text-xs font-bold transition-colors"
+                  onclick="openModal({
+                  title: 'Lenovo ThinkPad X1 Carbon Gen 12',
+                  image: './images/thinkpad.jpg',
+                  price: '1,599 $',
+                  desc: 'الجهاز الأكثر موثوقية لرجال الأعمال مع معالج إنتل ألترا المزود بوحدة معالجة عصبية NPU للذكاء الاصطناعي وبصمة إصبع وكاميرا الأشعة تحت الحمراء مع مصراع خصوصية فيزيائي.',
+                  specs: [
+                    { label: 'الشاشة', val: '14 بوصة 2.8K (2880x1800) OLED 120Hz 400 nits' },
+                    { label: 'المعالج', val: 'Intel Core Ultra 7 155H مع 16 نواة ومحرك ذكاء اصطناعي' },
+                    { label: 'الذاكرة', val: '32GB LPDDR5x فائقة التوفير للطاقة' },
+                    { label: 'التخزين', val: '1TB M.2 2280 PCIe Gen4 NVMe Opal 2.0 SSD' },
+                    { label: 'الوزن والبطارية', val: 'وزن فائق الخفة 1.09 كجم وبطارية تدوم طوال ساعات السفر' }
+                  ]
+                })">
+                  عرض التفاصيل
+                </button>
+                <a
+                  class="py-2.5 rounded-lg bg-brand-orange hover:bg-brand-orangehover text-white text-xs font-bold text-center transition-colors"
+                  href="https://wa.me/201068752427?text=مرحباً،%20أستفسر%20عن%20ThinkPad%20X1%20Carbon"
+                  target="_blank">
+                  استفسر عبر واتساب
+                </a>
+              </div>
+            </div>
+          </div>
+          <!-- Laptop 3: Razer Blade 16 Mini-LED -->
+          <div
+            class="bg-white rounded-3xl p-6 border border-brand-border/70 hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+            <div>
+              <div
+                class="relative w-full h-56 rounded-2xl bg-gray-100 overflow-hidden mb-5">
+                <img alt="Razer Blade 16"
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  src="./images/laptop games.jpg" />
+                <span
+                  class="absolute top-3 right-3 px-3 py-1 rounded-md bg-[#142B4A] text-white text-xs font-bold">Dual-Mode
+                  Mini-LED</span>
+              </div>
+              <div class="flex items-center gap-2 mb-3">
+                <span
+                  class="px-2.5 py-1 rounded bg-[#F8F7F3] text-xs font-bold text-brand-orange">RTX
+                  4080 (175W)</span>
+                <span
+                  class="px-2.5 py-1 rounded bg-[#F8F7F3] text-xs font-bold text-[#142B4A]">ألومنيوم
+                  CNC أسود</span>
+              </div>
+              <h3 class="text-xl font-bold text-[#142B4A]">Razer Blade 16
+                Mini-LED</h3>
+              <p class="text-xs text-brand-muted mt-2 leading-relaxed">لابتوب
+                الألعاب والإنتاجية الأكثر فخامة بشاشة ثنائية الوضع تتيح التبديل
+                بين دقة 4K للمصممين و240Hz للاعبين.</p>
+              <div class="mt-5 space-y-2 text-xs">
+                <div class="flex justify-between py-1 border-b border-gray-100">
+                  <span class="text-gray-500">المعالج:</span>
+                  <span class="font-bold text-gray-800">Intel Core i9-14900HX
+                    (24 Cores)</span>
+                </div>
+                <div class="flex justify-between py-1 border-b border-gray-100">
+                  <span class="text-gray-500">الرام:</span>
+                  <span class="font-bold text-gray-800">32GB DDR5 5600MHz</span>
+                </div>
+                <div class="flex justify-between py-1 border-b border-gray-100">
+                  <span class="text-gray-500">التخزين:</span>
+                  <span class="font-bold text-gray-800">2TB PCIe 4.0 SSD</span>
+                </div>
+                <div class="flex justify-between py-1 border-b border-gray-100">
+                  <span class="text-gray-500">كرت الشاشة:</span>
+                  <span class="font-bold text-gray-800">NVIDIA GeForce RTX 4080
+                    12GB</span>
+                </div>
+              </div>
+            </div>
+            <div class="mt-6 pt-4 border-t border-brand-border">
+              <div class="flex items-center justify-between mb-4">
+                <span class="text-xs text-brand-muted font-bold">السعر
+                  التقريبي</span>
+                <span class="text-2xl font-black text-[#142B4A]">2,999 $</span>
+              </div>
+              <div class="grid grid-cols-2 gap-2">
+                <button
+                  class="py-2.5 rounded-lg bg-[#142B4A] hover:bg-[#0B1A2F] text-white text-xs font-bold transition-colors"
+                  onclick="openModal({
+                  title: 'Razer Blade 16 Mini-LED',
+                  image: './images/laptop games.jpg',
+                  price: '2,999 $',
+                  desc: 'تحفة ريزر الهندسية المصنوعة بقطع CNC من قطعة ألومنيوم واحدة مع أول شاشة Mini-LED في العالم تدعم وضعين للعرض (4K 120Hz أو FHD+ 240Hz).',
+                  specs: [
+                    { label: 'الشاشة', val: '16 بوصة ثنائية الوضع Mini-LED بدقة 4K 120Hz أو FHD+ 240Hz' },
+                    { label: 'المعالج', val: 'Intel Core i9-14900HX فائق السرعة' },
+                    { label: 'كرت الشاشة', val: 'RTX 4080 بقدرة طاقة قصوى 175W مع تقنية Advanced Optimus' },
+                    { label: 'الذاكرة والتخزين', val: '32GB DDR5 مع 2TB NVMe PCIe 4.0' },
+                    { label: 'التبريد والهيكل', val: 'غرفة بخار مخصصة Vapor Chamber وهيكل ألومنيوم أسود مؤكسد' }
+                  ]
+                })">
+                  عرض التفاصيل
+                </button>
+                <a
+                  class="py-2.5 rounded-lg bg-brand-orange hover:bg-brand-orangehover text-white text-xs font-bold text-center transition-colors"
+                  href="https://wa.me/201068752427?text=مرحباً،%20أستفسر%20عن%20Razer%20Blade%2016"
+                  target="_blank">
+                  استفسر عبر واتساب
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ================= SECTION 7: PROMOTIONAL / OFFERS BANNER ================= -->
+    <section class="py-16 bg-[#F8F7F3]">
+      <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10">
+        <div
+          class="relative overflow-hidden rounded-3xl bg-[#142B4A] text-white p-8 md:p-14 shadow-2xl border border-white/10">
+          <!-- Glow accents -->
+          <div
+            class="absolute -right-20 -top-20 w-96 h-96 rounded-full bg-brand-orange/20 blur-3xl pointer-events-none"></div>
+          <div
+            class="absolute left-10 -bottom-20 w-80 h-80 rounded-full bg-blue-500/10 blur-3xl pointer-events-none"></div>
+          <div
+            class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-7 flex flex-col items-start text-right">
+              <span
+                class="px-4 py-1.5 rounded-full bg-brand-orange/20 border border-brand-orange/30 text-brand-orange text-xs font-bold uppercase tracking-wider mb-4">
+                عروض استثنائية لفترة محدودة
+              </span>
+              <h2
+                class="text-3xl sm:text-4xl lg:text-5xl font-black leading-tight">
+                أفضل الأجهزة بأفضل العروض. <br />
+                <span class="text-brand-orange">استشر خبيرنا التقني الآن.</span>
+              </h2>
+              <p class="mt-4 text-base text-gray-300 leading-relaxed max-w-xl">
+                هل تبحث عن أفضل جهاز يناسب ميزانيتك وطبيعة عملك؟ تواصل معنا
+                مباشرة عبر واتساب لتلقي المشورة المجانية حول أسعار وعروض باقات
+                الهواتف وأجهزة اللابتوب الاحترافية.
+              </p>
+              <div class="mt-8 flex flex-wrap items-center gap-4">
+                <a
+                  class="inline-flex items-center gap-2.5 px-8 py-3.5 rounded-xl bg-brand-orange hover:bg-brand-orangehover text-white text-base font-bold shadow-lg shadow-brand-orange/40 transition-all transform hover:-translate-y-0.5"
+                  href="https://wa.me/201068752427?text=مرحباً،%20أود%20الاستفسار%20عن%20العروض%20الحالية%20على%20الهواتف%20واللابتوبات"
+                  rel="noopener noreferrer" target="_blank">
+                  <span
+                    class="material-symbols-outlined text-[20px]">chat</span>
+                  <span>استفسر عن العروض عبر واتساب</span>
+                </a>
+                <span class="text-xs text-gray-300 flex items-center gap-1.5">
+                  <span class="w-2 h-2 rounded-full bg-green-500"></span>
+                  مستشارونا متاحون للرد السريع
+                </span>
+              </div>
+            </div>
+            <div class="lg:col-span-5 flex justify-center lg:justify-end">
+              <div
+                class="relative w-full max-w-sm rounded-2xl overflow-hidden shadow-2xl border border-white/20 aspect-[4/3] bg-[#0B1A2F]">
+                <img alt="عروض تيك زون" class="w-full h-full object-cover"
+                  src="./images/about.jpg" />
+                <div
+                  class="absolute inset-0 bg-gradient-to-t from-[#142B4A]/90 via-transparent to-transparent"></div>
+                <div
+                  class="absolute bottom-4 right-4 left-4 flex items-center justify-between text-xs">
+                  <span class="font-bold text-white">باقة استوديو المبدعين
+                    2025</span>
+                  <span
+                    class="px-2.5 py-1 rounded bg-brand-orange text-white font-extrabold">استفسر
+                    عن الخصم</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ================= SECTION 8: WHY CHOOSE US? ================= -->
+    <section class="py-20 bg-white border-y border-brand-border/60">
+      <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10">
+        <div class="text-center max-w-2xl mx-auto mb-16">
+          <span
+            class="text-xs font-bold text-brand-orange tracking-widest uppercase">لماذا
+            تيك زون؟</span>
+          <h2 class="text-3xl lg:text-4xl font-black text-[#142B4A] mt-1">معايير
+            الدقة والشفافية التقنية</h2>
+          <p class="text-brand-muted text-sm sm:text-base mt-2">نقدم تجربة
+            استعراض واستشارة تقنية مبنية على المصداقية والخبرة الهندسية
+            العميقة.</p>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+          <!-- Card 1 -->
+          <div
+            class="bg-[#F8F7F3] p-8 rounded-2xl border border-brand-border/80 hover:shadow-lg transition-all text-right group">
+            <div
+              class="w-14 h-14 rounded-xl bg-brand-orange/15 text-brand-orange flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+              <span
+                class="material-symbols-outlined text-[32px]">verified</span>
+            </div>
+            <h3 class="text-xl font-bold text-[#142B4A]">منتجات أصلية
+              وموثوقة</h3>
+            <p class="text-sm text-brand-muted mt-3 leading-relaxed">
+              جميع الأجهزة المعروضة صادرة من الوكلاء الرسميين وبأرقام تسلسلية
+              معتمدة مع ضمان المصنع الكامل دون أي أجهزة مجددة أو مقلدة.
+            </p>
+          </div>
+          <!-- Card 2 -->
+          <div
+            class="bg-[#F8F7F3] p-8 rounded-2xl border border-brand-border/80 hover:shadow-lg transition-all text-right group">
+            <div
+              class="w-14 h-14 rounded-xl bg-[#142B4A]/10 text-[#142B4A] flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+              <span
+                class="material-symbols-outlined text-[32px]">price_check</span>
+            </div>
+            <h3 class="text-xl font-bold text-[#142B4A]">أسعار تنافسية
+              ومحدثة</h3>
+            <p class="text-sm text-brand-muted mt-3 leading-relaxed">
+              نتابع بدقة مؤشرات الأسعار العالمية والمحلية لنضمن لك دائماً أفضل
+              قيمة مقابل المال مع شفافية تامة في توضيح المواصفات.
+            </p>
+          </div>
+          <!-- Card 3 -->
+          <div
+            class="bg-[#F8F7F3] p-8 rounded-2xl border border-brand-border/80 hover:shadow-lg transition-all text-right group">
+            <div
+              class="w-14 h-14 rounded-xl bg-brand-orange/15 text-brand-orange flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+              <span
+                class="material-symbols-outlined text-[32px]">tips_and_updates</span>
+            </div>
+            <h3 class="text-xl font-bold text-[#142B4A]">مساعدة في اختيار
+              الجهاز</h3>
+            <p class="text-sm text-brand-muted mt-3 leading-relaxed">
+              مهندسو وخبراء تيك زون يساعدونك في المفاضلة بين المعالجات وكروت
+              الشاشة ونوع الشاشات لاختيار اللابتوب أو الهاتف الأنسب لاستخدامك.
+            </p>
+          </div>
+          <!-- Card 4 -->
+          <div
+            class="bg-[#F8F7F3] p-8 rounded-2xl border border-brand-border/80 hover:shadow-lg transition-all text-right group">
+            <div
+              class="w-14 h-14 rounded-xl bg-[#142B4A]/10 text-[#142B4A] flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+              <span
+                class="material-symbols-outlined text-[32px]">support_agent</span>
+            </div>
+            <h3 class="text-xl font-bold text-[#142B4A]">دعم وتواصل مباشر</h3>
+            <p class="text-sm text-brand-muted mt-3 leading-relaxed">
+              خدمة عملاء نشطة عبر تطبيق واتساب للإجابة الفورية عن كافة
+              استفساراتك الفنية، مواعيد التوفر، والتوصيل السريع.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ================= SECTION 9: CONTACT US SECTION ================= -->
+    <section class="py-20 bg-[#F8F7F3]" id="contact">
+      <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10">
+        <div
+          class="bg-white rounded-3xl p-8 sm:p-12 lg:p-16 border border-brand-border shadow-xl">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+            <div class="lg:col-span-7 text-right">
+              <span
+                class="text-xs font-bold text-brand-orange tracking-widest uppercase">تواصل
+                فوري وسريع</span>
+              <h2 class="text-3xl sm:text-4xl font-black text-[#142B4A] mt-2">هل
+                أعجبك أحد منتجاتنا؟</h2>
+              <p
+                class="text-base text-brand-muted mt-3 leading-relaxed max-w-xl">
+                فريقنا جاهز لمساعدتك في الحصول على تفاصيل إضافية، صور واقعية
+                للمنتج، أو حجز موعد للمعاينة والتأكد من توافر النسخة والمواصفات
+                التي تفضلها.
+              </p>
+              <!-- Direct Contact Points -->
+              <div class="mt-8 space-y-4">
+                <a
+                  class="flex items-center gap-4 p-4 rounded-xl bg-[#F8F7F3] hover:bg-green-50 border border-brand-border/70 hover:border-green-300 transition-colors group"
+                  href="https://wa.me/201068752427" target="_blank">
+                  <div
+                    class="w-12 h-12 rounded-lg bg-green-500 text-white flex items-center justify-center shrink-0 shadow-md">
+                    <span
+                      class="material-symbols-outlined text-[24px]">chat</span>
+                  </div>
+                  <div class="text-right">
+                    <p class="text-xs text-brand-muted font-bold">المحادثة
+                      الفورية عبر واتساب</p>
+                    <p
+                      class="text-base font-black text-[#142B4A] group-hover:text-green-700 transition-colors"
+                      dir="ltr">+20 1068752427</p>
+                  </div>
+                </a>
+                <div
+                  class="flex items-center gap-4 p-4 rounded-xl bg-[#F8F7F3] border border-brand-border/70">
+                  <div
+                    class="w-12 h-12 rounded-lg bg-[#142B4A] text-white flex items-center justify-center shrink-0">
+                    <span
+                      class="material-symbols-outlined text-[24px]">mail</span>
+                  </div>
+                  <div class="text-right">
+                    <p class="text-xs text-brand-muted font-bold">البريد
+                      الإلكتروني للاستفسارات</p>
+                    <p class="text-sm font-black text-[#142B4A]"
+                      dir="ltr">elshamyramadan203@gmail.com</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              class="lg:col-span-5 flex flex-col items-center justify-center p-8 rounded-2xl bg-[#142B4A] text-white text-center">
+              <div
+                class="w-16 h-16 rounded-full bg-brand-orange flex items-center justify-center text-white mb-5 shadow-lg shadow-brand-orange/40">
+                <span
+                  class="material-symbols-outlined text-[32px]">quickreply</span>
+              </div>
+              <h3 class="text-2xl font-black">جاهز للبدء؟</h3>
+              <p class="text-xs text-gray-300 mt-2 max-w-xs leading-relaxed">
+                انقر على الزر بالأسفل للانتقال مباشرة إلى محادثة واتساب الرسمية
+                لخدمة عملاء تيك زون.
+              </p>
+              <a
+                class="mt-6 w-full py-4 rounded-xl bg-brand-orange hover:bg-brand-orangehover text-white text-base font-bold shadow-lg shadow-brand-orange/30 transition-all flex items-center justify-center gap-2"
+                href="https://wa.me/201068752427" rel="noopener noreferrer"
+                target="_blank">
+                <span>فتح محادثة واتساب الآن</span>
+                <span
+                  class="material-symbols-outlined text-[20px] rotate-180">arrow_forward</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ================= SECTION 10: FOOTER ================= -->
+    <footer class="bg-[#142B4A] text-gray-300 border-t border-[#142B4A]">
+      <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 pt-16 pb-12">
+        <div
+          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-white/10">
+          <!-- Brand Info -->
+          <div class="lg:col-span-2 space-y-4 text-right">
+            <div class="flex items-center gap-3">
+              <div
+                class="w-9 h-9 rounded-lg bg-brand-orange flex items-center justify-center text-white font-bold">
+                <span
+                  class="material-symbols-outlined text-[20px]">devices</span>
+              </div>
+              <span
+                class="text-2xl font-black text-white tracking-wider">TECHZONE</span>
+            </div>
+            <p class="text-sm text-gray-300 leading-relaxed max-w-sm">
+              المنصة والكتالوج الرقمي الرائد لاستعراض أرقى الهواتف الذكية
+              وحواسيب اللابتوب عالية الأداء، مع دعم واستشارات فنية فورية.
+            </p>
+            <div class="flex items-center gap-3 pt-2">
+              <a
+                class="w-10 h-10 rounded-full bg-white/10 hover:bg-brand-orange hover:text-white flex items-center justify-center transition-colors"
+                href="https://wa.me/201068752427" target="_blank"
+                title="واتساب">
+                <span class="material-symbols-outlined text-[18px]">chat</span>
+              </a>
+              <a
+                class="w-10 h-10 rounded-full bg-white/10 hover:bg-brand-orange hover:text-white flex items-center justify-center transition-colors"
+                href="#" title="تويتر / X">
+                <span class="material-symbols-outlined text-[18px]">share</span>
+              </a>
+              <a
+                class="w-10 h-10 rounded-full bg-white/10 hover:bg-brand-orange hover:text-white flex items-center justify-center transition-colors"
+                href="#" title="الموقع">
+                <span
+                  class="material-symbols-outlined text-[18px]">language</span>
+              </a>
+            </div>
+          </div>
+          <!-- Quick Links -->
+          <div class="space-y-3 text-right">
+            <h4
+              class="text-sm font-bold text-white uppercase tracking-wider">روابط
+              سريعة</h4>
+            <ul class="space-y-2 text-xs font-medium">
+              <li><a class="hover:text-brand-orange transition-colors"
+                  href="#hero">الرئيسية</a></li>
+              <li><a class="hover:text-brand-orange transition-colors"
+                  href="#categories">تصنيفات الأجهزة</a></li>
+              <li><a class="hover:text-brand-orange transition-colors"
+                  href="#featured">المنتجات المميزة</a></li>
+              <li><a class="hover:text-brand-orange transition-colors"
+                  href="#contact">استفسار مباشر</a></li>
+            </ul>
+          </div>
+          <!-- Products -->
+          <div class="space-y-3 text-right">
+            <h4
+              class="text-sm font-bold text-white uppercase tracking-wider">الأقسام</h4>
+            <ul class="space-y-2 text-xs font-medium">
+              <li><a class="hover:text-brand-orange transition-colors"
+                  href="#smartphones">الهواتف الذكية الفلاجشيب</a></li>
+              <li><a class="hover:text-brand-orange transition-colors"
+                  href="#laptops">لابتوبات الأعمال والإنتاجية</a></li>
+              <li><a class="hover:text-brand-orange transition-colors"
+                  href="#categories">لابتوبات الجيمنج الاحترافية</a></li>
+              <li><a class="hover:text-brand-orange transition-colors"
+                  href="#categories">الإكسسوارات والشواحن الذكية</a></li>
+            </ul>
+          </div>
+          <!-- WhatsApp Info Badge -->
+          <div class="space-y-3 text-right">
+            <h4
+              class="text-sm font-bold text-white uppercase tracking-wider">قناة
+              التواصل</h4>
+            <p class="text-xs text-gray-300 leading-relaxed">
+              استقبل ردوداً سريعة وتفاصيل التوافر من فريق المبيعات والاستشارات
+              الفنية.
+            </p>
+            <a
+              class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-green-600 hover:bg-green-700 text-white text-xs font-bold transition-colors"
+              href="https://wa.me/201068752427" target="_blank">
+              <span class="material-symbols-outlined text-[16px]">chat</span>
+              <span>واتساب: +201068752427</span>
+            </a>
+          </div>
+        </div>
+        <div
+          class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-gray-400">
+          <p>© 2025 تيك زون TECHZONE. جميع الحقوق محفوظة. كتالوج منتجات رقمي
+            لأغراض الاستعراض والاستفسار.</p>
+          <div class="flex items-center gap-4">
+            <span>أجهزة معتمدة 100%</span>
+            <span>•</span>
+            <span>خدمة عملاء فورية</span>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- ================= INTERACTIVE PRODUCT DETAILS MODAL ================= -->
+    <div
+      class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-6 overflow-y-auto modal-backdrop-blur bg-black/60 transition-opacity duration-300"
+      id="productModal">
+      <div
+        class="relative w-full max-w-2xl bg-white rounded-3xl shadow-2xl border border-brand-border overflow-hidden my-8 transform transition-all text-right animate-in fade-in zoom-in-95 duration-200">
+        <!-- Modal Header -->
+        <div
+          class="flex items-center justify-between px-6 py-4 border-b border-brand-border/60 bg-[#F8F7F3]">
+          <h3 class="text-xl font-black text-[#142B4A]" id="modalTitle">تفاصيل
+            الجهاز</h3>
+          <button aria-label="إغلاق النافذة"
+            class="w-8 h-8 rounded-full bg-gray-200 hover:bg-gray-300 text-gray-700 flex items-center justify-center transition-colors"
+            onclick="closeModal()">
+            <span class="material-symbols-outlined text-[20px]">close</span>
+          </button>
+        </div>
+        <!-- Modal Body -->
+        <div class="p-6 max-h-[75vh] overflow-y-auto">
+          <!-- Image & Main info -->
+          <div class="flex flex-col sm:flex-row items-center gap-6 mb-6">
+            <div
+              class="w-full sm:w-48 h-48 rounded-2xl bg-[#F8F7F3] p-2 flex items-center justify-center overflow-hidden shrink-0">
+              <img alt="صورة المنتج" class="w-full h-full object-contain"
+                id="modalImage" src />
+            </div>
+            <div class="flex-1 text-right">
+              <span
+                class="px-2.5 py-1 rounded bg-brand-orange/15 text-brand-orange font-bold text-xs">مواصفات
+                المصنع الرسمية</span>
+              <h4 class="text-2xl font-black text-[#142B4A] mt-2"
+                id="modalName"></h4>
+              <p class="text-xs text-brand-muted mt-2 leading-relaxed"
+                id="modalDesc"></p>
+              <div class="mt-4 flex items-baseline gap-2">
+                <span class="text-xs text-brand-muted">السعر التقديري:</span>
+                <span class="text-2xl font-black text-[#142B4A]"
+                  id="modalPrice"></span>
+              </div>
+            </div>
+          </div>
+          <!-- Specifications Table -->
+          <div class="mt-4">
+            <h5
+              class="text-sm font-bold text-[#142B4A] mb-3 flex items-center gap-1.5">
+              <span
+                class="material-symbols-outlined text-brand-orange text-[18px]">tune</span>
+              جدول المواصفات التقنية
+            </h5>
+            <div
+              class="border border-brand-border rounded-xl overflow-hidden text-xs">
+              <table class="w-full text-right divide-y divide-brand-border">
+                <tbody class="divide-y divide-brand-border bg-white"
+                  id="modalSpecsTable">
+                  <!-- Injected via JavaScript -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+        <!-- Modal Footer -->
+        <div
+          class="px-6 py-4 border-t border-brand-border/60 bg-[#F8F7F3] flex flex-col sm:flex-row items-center justify-between gap-3">
+          <p class="text-[11px] text-brand-muted">للتأكد من توفر اللون أو السعة
+            اتصل مباشرة بفريق الدعم.</p>
+          <div class="flex items-center gap-2 w-full sm:w-auto">
+            <button
+              class="w-1/2 sm:w-auto px-5 py-2.5 rounded-xl border border-gray-300 text-gray-700 text-xs font-bold hover:bg-gray-100 transition-colors"
+              onclick="closeModal()">
+              إغلاق
+            </button>
+            <a
+              class="w-1/2 sm:w-auto px-6 py-2.5 rounded-xl bg-brand-orange hover:bg-brand-orangehover text-white text-xs font-bold flex items-center justify-center gap-1.5 transition-all shadow-md shadow-brand-orange/30"
+              href="https://wa.me/201000000000" id="modalWhatsappLink"
+              target="_blank">
+              <span>استفسر عبر واتساب</span>
+              <span class="material-symbols-outlined text-[16px]">chat</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Vanilla JavaScript for Modal and Mobile Drawer -->
+    <script>
+    // Mobile Drawer Toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    if (mobileMenuBtn && mobileMenu) {
+      mobileMenuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+      });
+      // Close drawer upon clicking any link
+      mobileMenu.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+      });
+    }
+
+    // Modal Operations
+    const modal = document.getElementById('productModal');
+    const modalTitle = document.getElementById('modalTitle');
+    const modalName = document.getElementById('modalName');
+    const modalImage = document.getElementById('modalImage');
+    const modalDesc = document.getElementById('modalDesc');
+    const modalPrice = document.getElementById('modalPrice');
+    const modalSpecsTable = document.getElementById('modalSpecsTable');
+    const modalWhatsappLink = document.getElementById('modalWhatsappLink');
+
+    function openModal(data) {
+      if (!modal) return;
+      modalTitle.textContent = data.title;
+      modalName.textContent = data.title;
+      modalImage.src = data.image;
+      modalDesc.textContent = data.desc;
+      modalPrice.textContent = data.price;
+
+      // Populate specs table
+      modalSpecsTable.innerHTML = '';
+      if (data.specs && data.specs.length > 0) {
+        data.specs.forEach(item => {
+          const row = document.createElement('tr');
+          row.className = 'hover:bg-gray-50 transition-colors';
+          row.innerHTML = `
+            <td class="px-4 py-2.5 font-bold text-gray-700 bg-gray-50/80 w-1/3 border-l border-brand-border">${item.label}</td>
+            <td class="px-4 py-2.5 text-gray-800">${item.val}</td>
+          `;
+          modalSpecsTable.appendChild(row);
+        });
+      }
+
+      // Customize WhatsApp link
+      const encodedMsg = encodeURIComponent(`مرحباً تيك زون، أود الاستفسار عن تفاصيل وسعر جهاز: ${data.title}`);
+      modalWhatsappLink.href = `https://wa.me/201000000000?text=${encodedMsg}`;
+
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeModal() {
+      if (!modal) return;
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    // Close on backdrop click
+    if (modal) {
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal) {
+          closeModal();
+        }
+      });
+    }
+
+    // Close on Escape key press
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && modal && !modal.classList.contains('hidden')) {
+        closeModal();
+      }
+    });
+
+
+/* =========================================
+   TECHZONE - SCROLL ANIMATIONS
+========================================= */
+
+document.addEventListener("DOMContentLoaded", () => {
+
+  // Check reduced motion preference
+  const prefersReducedMotion = window.matchMedia(
+    "(prefers-reduced-motion: reduce)"
+  ).matches;
+
+  if (prefersReducedMotion) return;
+
+  // =====================================
+  // HERO ANIMATION
+  // =====================================
+
+  const heroText = document.querySelector(
+    "#hero .grid > div:first-child"
+  );
+
+  const heroVisual = document.querySelector(
+    "#hero .grid > div:last-child"
+  );
+
+  if (heroText) {
+    heroText.classList.add("hero-content");
+  }
+
+  if (heroVisual) {
+    heroVisual.classList.add("hero-visual");
+  }
+
+  // =====================================
+  // FLOATING HERO BADGES
+  // =====================================
+
+  const heroBadges = document.querySelectorAll(
+    "#hero .absolute.top-4, #hero .absolute.bottom-4"
+  );
+
+  heroBadges.forEach((badge, index) => {
+    badge.classList.add("floating-badge");
+    badge.style.animationDelay = `${index * 0.3}s`;
+  });
+
+  // =====================================
+  // CATEGORY CARDS
+  // =====================================
+
+  const categoryCards = document.querySelectorAll(
+    "#categories .grid > div"
+  );
+
+  categoryCards.forEach(card => {
+    card.classList.add("category-card", "reveal");
+  });
+
+  // =====================================
+  // PRODUCT CARDS
+  // =====================================
+
+  const productSections = [
+    "#featured",
+    "#smartphones",
+    "#laptops"
+  ];
+
+  productSections.forEach(section => {
+
+    const cards = document.querySelectorAll(
+      `${section} .grid > div`
+    );
+
+    cards.forEach((card, index) => {
+      card.classList.add("product-card");
+
+      // Stagger animation
+      card.style.transitionDelay =
+        `${(index % 4) * 120}ms`;
+    });
+
+  });
+
+  // =====================================
+  // SECTION HEADINGS
+  // =====================================
+
+  const sectionHeadings = document.querySelectorAll(
+    "#categories .mb-12, #featured .mb-12, #smartphones .mb-12, #laptops .mb-12"
+  );
+
+  sectionHeadings.forEach(heading => {
+    heading.classList.add("reveal");
+  });
+
+  // =====================================
+  // CONTACT SECTION
+  // =====================================
+
+  const contactSection = document.querySelector(
+    "#contact .grid"
+  );
+
+  if (contactSection) {
+    contactSection.classList.add("reveal");
+  }
+
+  // =====================================
+  // SCROLL OBSERVER
+  // =====================================
+
+  const animatedElements = document.querySelectorAll(
+    ".reveal, .reveal-left, .reveal-right, .product-card"
+  );
+
+  const observer = new IntersectionObserver(
+    (entries, observer) => {
+
+      entries.forEach(entry => {
+
+        if (entry.isIntersecting) {
+
+          entry.target.classList.add("active");
+
+          observer.unobserve(entry.target);
+
+        }
+
+      });
+
+    },
+    {
+      threshold: 0.12,
+      rootMargin: "0px 0px -40px 0px"
+    }
+  );
+
+  animatedElements.forEach(element => {
+    observer.observe(element);
+  });
+
+});
+
+  </script>
+  </body></html>
